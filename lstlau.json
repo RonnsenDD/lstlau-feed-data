@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T10:49:27.494Z",
+  "generated": "2026-12-03T13:21:01.177Z",
   "source": "Leitstelle Lausitz",
   "parserVersion": "1.4.0",
   "itemCount": 23,
@@ -40,8 +40,8 @@
       "endDate": "2026-12-02",
       "startTime": "09:30",
       "endTime": "12:30",
-      "active": true,
-      "status": "active",
+      "active": false,
+      "status": "expired",
       "category": "Wartung",
       "title": "Wartungsarbeiten CommandX am 02.12.2026, 9:30 Uhr bis 12:30 Uhr",
       "date": "2026-12-02",
