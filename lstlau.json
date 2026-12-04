@@ -1,9 +1,34 @@
 {
-  "generated": "2026-12-03T13:21:01.177Z",
+  "generated": "2026-12-04T08:35:06.290Z",
   "source": "Leitstelle Lausitz",
   "parserVersion": "1.4.0",
-  "itemCount": 23,
+  "itemCount": 24,
   "items": [
+    {
+      "id": "newsletter-99",
+      "sourceType": "newsletter",
+      "source": "Leitstelle Lausitz Newsletter",
+      "newsletterId": 99,
+      "start": "2026-12-07T09:00:00",
+      "end": "2026-12-07T15:00:00",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "startTime": "09:00",
+      "endTime": "15:00",
+      "active": true,
+      "status": "scheduled",
+      "category": "Wartung",
+      "title": "Wartungsarbeiten BOS-Messenger am 07.12.2026 & Element X",
+      "date": "2026-12-07",
+      "summary": "Geschäftsstelle des Leitstellenverbunds Netzwerk 112 - Brandenburg Newsletter der kommunalen Arbeitsgemeinschaft der Leitstellen im Land Brandenburg Wartungsarbeiten BOS-Messenger am 07.12.2026 & Element X Sehr geehrte Damen und Herren, am 07.12.2026 finden in der Zeit von 9:00 Uhr bis 15:00 Uhr Wartungsarbeiten am BOS-Messenger statt.",
+      "url": "https://www.leitstelle-lausitz.de/wp-admin/admin-ajax.php?action=tnp&na=v&nk=361-a3fdbffc5a&id=99",
+      "links": [
+        {
+          "text": "leitstelle-lausitz.de",
+          "url": "https://www.leitstelle-lausitz.de/"
+        }
+      ]
+    },
     {
       "id": "newsletter-98",
       "sourceType": "newsletter",
