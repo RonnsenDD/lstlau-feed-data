@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T23:20:08.951Z",
+  "generated": "2026-12-07T08:05:17.851Z",
   "source": "Leitstelle Lausitz",
   "parserVersion": "1.4.0",
   "itemCount": 24,
@@ -16,7 +16,7 @@
       "startTime": "09:00",
       "endTime": "15:00",
       "active": true,
-      "status": "scheduled",
+      "status": "active",
       "category": "Wartung",
       "title": "Wartungsarbeiten BOS-Messenger am 07.12.2026 & Element X",
       "date": "2026-12-07",
