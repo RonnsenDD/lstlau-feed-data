@@ -1,9 +1,121 @@
 {
-  "generated": "2026-12-17T16:31:55.843Z",
+  "generated": "2026-12-17T21:12:02.715Z",
   "source": "Leitstelle Lausitz",
   "parserVersion": "1.4.0",
-  "itemCount": 24,
+  "itemCount": 25,
   "items": [
+    {
+      "id": "newsletter-100",
+      "sourceType": "newsletter",
+      "source": "Leitstelle Lausitz Newsletter",
+      "newsletterId": 100,
+      "start": null,
+      "end": null,
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-01",
+      "startTime": null,
+      "endTime": null,
+      "active": true,
+      "status": "active",
+      "category": "Störung",
+      "title": "Netzwerk 112 Newsletter 4/26",
+      "date": "2027-03-01",
+      "summary": "Themen im Newsletter: [mehr lesen...]; [mehr lesen...]; Alarmierungserlass (AeFRK); [mehr lesen...]; [im LVN mehr lesen...]; [im LVN mehr lesen...].",
+      "url": "https://www.leitstelle-lausitz.de/wp-admin/admin-ajax.php?action=tnp&na=v&nk=361-a3fdbffc5a&id=100",
+      "links": [
+        {
+          "text": "Newsletter der kommunalen Arbeitsgemeinschaft der Leitstellen im Land Brandenburg",
+          "url": "https://www.leitstelle-lausitz.de/"
+        },
+        {
+          "text": "[mehr lesen...]",
+          "url": "https://www.leitstelle-lausitz.de/bos-messenger-element-classic-ade-willkommen-element-x/"
+        },
+        {
+          "text": "[mehr lesen...]",
+          "url": "https://www.leitstelle-lausitz.de/das-stammdatenportal-webdata-ist-ab-sofort-wieder-ueber-das-internet-erreichbar/"
+        },
+        {
+          "text": "Alarmierungserlass (AeFRK)",
+          "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/aefrk"
+        },
+        {
+          "text": "[mehr lesen...]",
+          "url": "https://www.leitstelle-lausitz.de/neue-einheitliche-einsatzstichworte-fuer-feuerwehr-und-rettungsdienst-ab-1-maerz-2027/"
+        },
+        {
+          "text": "[im LVN mehr lesen...]",
+          "url": "https://wiki.boscloud.lvnbb.de/commandx-app-beta-version-ab-sofort-fur-alle-im-produktivsystem-nutzbar/"
+        },
+        {
+          "text": "[im LVN mehr lesen...]",
+          "url": "https://wiki.boscloud.lvnbb.de/wachalarm-ip-web-2-2-wetter-termine-und-ticker-im-standby/"
+        }
+      ]
+    },
+    {
+      "id": "website-TmV1ZSBlaW5oZWl0",
+      "sourceType": "website",
+      "source": "Leitstelle Lausitz",
+      "start": null,
+      "end": null,
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "startTime": null,
+      "endTime": null,
+      "active": true,
+      "status": "active",
+      "category": "Information",
+      "title": "Neue einheitliche Einsatzstichworte für Feuerwehr und Rettungsdienst ab 1. März 2027",
+      "date": "2026-12-17",
+      "summary": "Im Land Brandenburg gelten künftig neue landeseinheitliche Einsatzstichworte für Feuerwehr, Katastrophenschutz und Rettungsdienst. Grundlage ist der gemeinsame Alarmierungserlass (AeFRK) (Link: https://bravors.brandenburg.de/verwaltungsvorschriften/aefrk) des Ministeriums des Innern und für Kommunales (MIK) und des Ministeriums für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt (MASGZ) vom 2. Dezember 2026. Bis zum 1.",
+      "url": "https://www.leitstelle-lausitz.de/neue-einheitliche-einsatzstichworte-fuer-feuerwehr-und-rettungsdienst-ab-1-maerz-2027/",
+      "categories": [],
+      "tags": [],
+      "summarySource": "Volltext des Beitrags"
+    },
+    {
+      "id": "website-Qk9TLU1lc3Nlbmdl",
+      "sourceType": "website",
+      "source": "Leitstelle Lausitz",
+      "start": null,
+      "end": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "active": true,
+      "status": "active",
+      "category": "Information",
+      "title": "BOS-Messenger – Element Classic adé, willkommen Element X",
+      "date": "2026-12-17",
+      "summary": "Zum Jahresende 2026 wird die App Element Classic eingestellt. Wer den BOS-Messenger mit Element Classic nutzt, sollte daher zeitnah auf die neue App Element X wechseln. Wer ist betroffen? Betroffen sind alle Nutzerinnen und Nutzer, die den BOS-Messenger mit der App Element Classic verwenden. Das gilt für Smartphones und Tablets mit Android oder Apple iOS. Auch die BOSpads sind betroffen. Was ändert sich?",
+      "url": "https://www.leitstelle-lausitz.de/bos-messenger-element-classic-ade-willkommen-element-x/",
+      "categories": [],
+      "tags": [],
+      "summarySource": "Volltext des Beitrags"
+    },
+    {
+      "id": "website-RGFzIFN0YW1tZGF0",
+      "sourceType": "website",
+      "source": "Leitstelle Lausitz",
+      "start": null,
+      "end": null,
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "active": true,
+      "status": "active",
+      "category": "Information",
+      "title": "Das Stammdatenportal WEBDATA ist ab sofort wieder über das Internet erreichbar.",
+      "date": "2026-12-17",
+      "summary": "Was ist WEBDATA? WEBDATA ist seit 2013 das zentrale Stammdatenportal im Land Brandenburg. Hier pflegen alle Führungskräfte und Leitstellen im Land ihre Alarm- und Ausrückeordnungen (AAO). Zudem werden in WEBDATA alle weiteren Stammdaten der Leitstellen gepflegt, etwa Einsatzorte, Erreichbarkeiten, Einsatzmittel sowie Alarm- und Kommunikationsmittel.",
+      "url": "https://www.leitstelle-lausitz.de/das-stammdatenportal-webdata-ist-ab-sofort-wieder-ueber-das-internet-erreichbar/",
+      "categories": [],
+      "tags": [],
+      "summarySource": "Volltext des Beitrags"
+    },
     {
       "id": "newsletter-99",
       "sourceType": "newsletter",
@@ -527,69 +639,6 @@
           "url": "https://www.leitstelle-lausitz.de/"
         }
       ]
-    },
-    {
-      "id": "website-QWt0dWVsbGUgU3TD",
-      "sourceType": "website",
-      "source": "Leitstelle Lausitz",
-      "start": null,
-      "end": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "endTime": null,
-      "active": true,
-      "status": "active",
-      "category": "Störung",
-      "title": "Aktuelle Störung bei den Einsatz-Vorinformationen",
-      "date": "2026-05-18",
-      "summary": "Die Einsatz-Vorinformationen der Leitstelle Lausitz können derzeit nicht über feuerwehr.social abgerufen werden. Grund dafür ist, dass die Plattform feuerwehr.social aktuell nicht im Internet erreichbar ist. Deshalb kann die Leitstelle Lausitz dort zurzeit keine EVI veröffentlichen. Wir haben bereits versucht, den Betreiber der Plattform zu erreichen. Bisher leider ohne Erfolg. Daher kann dieser Dienst momentan nicht zur Verfügung gestellt werden.",
-      "url": "https://www.leitstelle-lausitz.de/aktuelle-stoerung-bei-den-einsatz-vorinformationen/",
-      "categories": [],
-      "tags": [],
-      "summarySource": "Volltext des Beitrags"
-    },
-    {
-      "id": "website-V2VubiBpbSBOb3Rm",
-      "sourceType": "website",
-      "source": "Leitstelle Lausitz",
-      "start": null,
-      "end": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "endTime": null,
-      "active": true,
-      "status": "active",
-      "category": "Information",
-      "title": "Wenn im Notfall niemand mehr fragen kann",
-      "date": "2026-05-18",
-      "summary": "Nach einem schweren Fahrradsturz ist eine Patientin kaum noch ansprechbar. Für den Rettungsdienst stellen sich sofort entscheidende Fragen: Gibt es wichtige Medikamente, Vorerkrankungen, Notfallkontakte oder sogar eine Patientenverfügung? Digitale Notfalllösungen wollen diese Lücke schließen – aber auf sehr unterschiedliche Weise.",
-      "url": "https://www.leitstelle-lausitz.de/wenn-im-notfall-niemand-mehr-fragen-kann/",
-      "categories": [],
-      "tags": [],
-      "summarySource": "Volltext des Beitrags"
-    },
-    {
-      "id": "website-QmVmZWhsc3N0ZWxs",
-      "sourceType": "website",
-      "source": "Leitstelle Lausitz",
-      "start": null,
-      "end": null,
-      "startDate": null,
-      "endDate": null,
-      "startTime": null,
-      "endTime": null,
-      "active": true,
-      "status": "active",
-      "category": "Technische Information",
-      "title": "Befehlsstellenhandbuch aktualisiert",
-      "date": "2026-05-18",
-      "summary": "Mit der zunehmenden praktischen Nutzung digitaler Stabslagesoftware wird die digitale Führungsarbeit für viele Feuerwehren bereits ab der Alarmierung der ersten Einsatzkräfte zum Standard. Gleichzeitig besteht inzwischen die Möglichkeit, aktuelle Informationen zur Befehlsstelle direkt in digitalen Anwendungen zu pflegen und unmittelbar im Einsatzleitsystem zu hinterlegen.",
-      "url": "https://www.leitstelle-lausitz.de/befehlsstellenhandbuch-aktualisiert/",
-      "categories": [],
-      "tags": [],
-      "summarySource": "Volltext des Beitrags"
     },
     {
       "id": "newsletter-46",
