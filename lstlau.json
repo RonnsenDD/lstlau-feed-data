@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T15:06:03.585Z",
+  "generated": "2026-12-30T21:21:01.471Z",
   "source": "Leitstelle Lausitz",
   "parserVersion": "1.4.0",
-  "itemCount": 25,
+  "itemCount": 26,
   "items": [
     {
       "id": "newsletter-100",
@@ -471,6 +471,47 @@
         {
           "text": "https://sansec.io/research/php2shell",
           "url": "https://sansec.io/research/php2shell"
+        }
+      ]
+    },
+    {
+      "id": "newsletter-101",
+      "sourceType": "newsletter",
+      "source": "Leitstelle Lausitz Newsletter",
+      "newsletterId": 101,
+      "start": null,
+      "end": null,
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-15",
+      "startTime": null,
+      "endTime": null,
+      "active": true,
+      "status": "active",
+      "category": "Störung",
+      "title": "Netzwerk 112 Newsletter 5/26",
+      "date": "2026-10-15",
+      "summary": "Themen im Newsletter: BMG, 15.10.2026; Björn Steiger Stiftung: Notfallreform beschlossen; ZDFheute zum BSI-Lagebericht, 19.11.2026; F5 Labs zu PHP2Shell.",
+      "url": "https://www.leitstelle-lausitz.de/wp-admin/admin-ajax.php?action=tnp&na=v&nk=361-a3fdbffc5a&id=101",
+      "links": [
+        {
+          "text": "Newsletter der kommunalen Arbeitsgemeinschaft der Leitstellen im Land Brandenburg",
+          "url": "https://www.leitstelle-lausitz.de/"
+        },
+        {
+          "text": "BMG, 15.10.2026",
+          "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-notfallreform"
+        },
+        {
+          "text": "Björn Steiger Stiftung: Notfallreform beschlossen",
+          "url": "https://rettungslandschaft.steiger-stiftung.de/notfallreform-beschlossen/"
+        },
+        {
+          "text": "ZDFheute zum BSI-Lagebericht, 19.11.2026",
+          "url": "https://www.zdfheute.de/politik/deutschland/bsi-lagebericht-warnung-cyberangriff-ki-100.html"
+        },
+        {
+          "text": "F5 Labs zu PHP2Shell",
+          "url": "https://f5.com/labs/articles/php2shell-exploitation-attempts-observed"
         }
       ]
     },
